@@ -11,6 +11,7 @@ Comparison between Gigalixir and Heroku
 | | Remote console |  |
 | | Remote observer |  |
 | | Hot upgrades |  |
+| | Support Blue-Green deploy out of the box |  |
 | Cons | Doesn't provide integration app for example Redis | [Heroku limitations](https://hexdocs.pm/phoenix/heroku.html#limitations) |
 
 ### Summary 
