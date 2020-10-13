@@ -1,6 +1,6 @@
-Comparison between Gigalixir and Heroku
+[Comparison between Gigalixir and Heroku](https://gigalixir.readthedocs.io/en/latest/tiers-pricing.html#gigalixir-vs-heroku-feature-comparison)
 
-## Paid package
+## Paid Tier
 
 | #   |      Gigalixir      |  Heroku |
 |----------|:--------------|:------|
@@ -15,12 +15,12 @@ Comparison between Gigalixir and Heroku
 | Cons | Doesn't provide integration app for example Redis | [Heroku limitations](https://hexdocs.pm/phoenix/heroku.html#limitations) |
 
 ### Summary 
-In terms of the Paid package, as Heroku doesn't support the Elixir app well cause of their infrastructure behind that, so Gigalixir is a good choice as their support many BEAM features out of the box like clustering, hot upgrade,...
+In terms of the Paid Tier, as Heroku doesn't support the Elixir app well cause of their infrastructure behind that, so Gigalixir is a good choice as their support many BEAM features out of the box like clustering, hot upgrade,...
 
 But Gigalixir doesn't provide Redis so in case our app needs to use Redis, we have to create the Redis instance from another PASS service and connect to that from Gigalixir app or incase the app requires more security or complicate infrastructure, then we need to go with AWS or GCP.
  
 
-## Free package
+## Free Tier
 
 | #   |      Gigalixir      |  Heroku |
 |----------|:--------------|:------|
@@ -35,4 +35,4 @@ But Gigalixir doesn't provide Redis so in case our app needs to use Redis, we ha
 | | Need to re-deploy the app every month to keep the app alive|  |
 
 ### Summary 
-In terms of Free package, which doesn't require high performance or some advance Erlang features like Distributed clustering, prefer to use Heroku as we don't need to re-deploy the app every month
+In terms of Free Tier, which doesn't require high performance or some advance Erlang features like Distributed clustering, prefer to use Heroku as we don't need to re-deploy the app every month
