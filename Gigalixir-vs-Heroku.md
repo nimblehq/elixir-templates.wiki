@@ -13,6 +13,7 @@
 | | Hot upgrades |  |
 | | Support Blue-Green deploy out of the box |  |
 | Cons | Doesn't provide integration app for example Redis | [Heroku limitations](https://hexdocs.pm/phoenix/heroku.html#limitations) |
+| | [Data on disk is lost on restart](https://gigalixir.readthedocs.io/en/latest/disk.html) | Data on disk is lost on restart |
 
 ### Summary 
 In terms of the Paid Plan, as Heroku doesn't support the Elixir app well cause of their infrastructure behind that, so Gigalixir is a good choice as their support many BEAM features out of the box like clustering, hot upgrade,...
