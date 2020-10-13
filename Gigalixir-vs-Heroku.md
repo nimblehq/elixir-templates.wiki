@@ -25,8 +25,7 @@ But Gigalixir doesn't provide Redis so in case our app needs to use Redis, we ha
 
 | #   |      Gigalixir      |  Heroku |
 |----------|:--------------|:------|
-| Pros | Has free plan | Has free plan |
-| | Easy to deploy | Easy to deploy |
+|Pros | Easy to deploy | Easy to deploy |
 | | Support deploy with mix mode, release | Support deploy with mix mode, release |
 | | Free app never get sleep | Has many integration apps |
 | | | 500MB Ram on Free app |
