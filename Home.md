@@ -1,1 +1,1 @@
-Welcome to the elixir-templates wiki!
+Phoenix/Mix template for projects at Nimble.
